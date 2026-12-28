@@ -1,18 +1,18 @@
 {
     "nidana_chain": {
-        "Avidya_Ignorance": 33096.0668,
-        "Sankhara_Volitions": 61738.592,
-        "Vijnana_Consciousness": 47202.8901,
-        "Namarupa_NameForm": 51508.5947,
-        "Sadayatana_SixSenses": 45542.047,
-        "Sparsa_Contact": 48030.3612,
-        "Vedana_Feeling": 3796.3442,
-        "Trsna_Craving": 59682.3313,
-        "Upadana_Clinging": 32741.1916,
-        "Bhava_Becoming": 34998.2432,
-        "Jati_Birth": 8151.8557,
-        "Jaramarana_DecayDeath": 29160.552
+        "Avidya_Ignorance": 50602.287,
+        "Sankhara_Volitions": 259.882,
+        "Vijnana_Consciousness": 33766.9154,
+        "Namarupa_NameForm": 44922.1458,
+        "Sadayatana_SixSenses": 35083.9804,
+        "Sparsa_Contact": 33782.3868,
+        "Vedana_Feeling": 16154.7266,
+        "Trsna_Craving": 17576.3785,
+        "Upadana_Clinging": 55689.9505,
+        "Bhava_Becoming": 5299.0209,
+        "Jati_Birth": 16324.579,
+        "Jaramarana_DecayDeath": 41466.5595
     },
-    "karma_residual": 455649.0698,
+    "karma_residual": 350928.8124,
     "nirodha": true
 }
